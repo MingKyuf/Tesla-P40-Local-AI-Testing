@@ -1,8 +1,8 @@
-# PVE + Tesla P40 vGPU 部署记录
+# PVE + Tesla P40 vGPU 
 
 **简体中文** | [English](README.en.md) | [日本語](README.ja.md)
 
-## 1. 我的服务器配置
+## 1. 服务器配置
 
 | 项目 | 配置 |
 | --- | --- |
